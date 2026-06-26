@@ -1,0 +1,14 @@
+{
+  "name": "projex-claymorphism",
+  "version": "1.0.0",
+  "description": "Claymorphic project management and portfolio showcase system",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
